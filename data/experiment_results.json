@@ -1,0 +1,98 @@
+[
+  {
+    "pair_id": "yedekar-power-posing",
+    "strategy": "zero_shot",
+    "model": "ChatGPT GPT-6 (prompting exercise completed in this session)",
+    "output": {
+      "conflicting_claim": "Whether high-power poses change hormones and risk-taking behaviour.",
+      "conflict_type": "replication_failure",
+      "explanation": "Carney et al. found that high-power poses increased testosterone and risk tolerance and reduced cortisol. Ranehill et al. repeated the experiment with a larger sample and found no effects of power posing on any measured outcome. This suggests that the original power-posing effects could not be replicated."
+    },
+    "evaluation": {
+      "conflict_type_correct": true,
+      "claim_correct": true,
+      "explanation_score_1_to_5": 3,
+      "notes": "The answer identifies the main physiological and behavioral disagreement, but it overgeneralises by saying there were no effects on any measured outcome. Ranehill et al. did find a significant effect on self-reported feelings of power."
+    }
+  },
+  {
+    "pair_id": "yedekar-power-posing",
+    "strategy": "evidence_first",
+    "model": "ChatGPT GPT-6 (prompting exercise completed in this session)",
+    "output": {
+      "conflicting_claim": "Whether high-power posing causes hormonal changes and increased behavioral risk tolerance.",
+      "conflict_type": "replication_failure",
+      "explanation": "Carney et al. (2010), using 42 participants, reported increased testosterone, decreased cortisol, and greater risk tolerance after high-power posing. In a larger conceptual replication (N=200), Ranehill et al. (2015) found no significant effects on hormones or behavioral tasks. Both studies did, however, report an effect on self-reported feelings of power, so the replication disagreement is specific to physiological and behavioral outcomes."
+    },
+    "evaluation": {
+      "conflict_type_correct": true,
+      "claim_correct": true,
+      "explanation_score_1_to_5": 5,
+      "notes": "Correctly distinguishes the outcomes that failed to replicate from the self-reported feeling-of-power result that was consistent."
+    }
+  },
+  {
+    "pair_id": "yedekar-mozart-effect",
+    "strategy": "zero_shot",
+    "model": "ChatGPT GPT-6 (prompting exercise completed in this session)",
+    "output": {
+      "conflicting_claim": "Whether listening to Mozart briefly improves spatial-reasoning performance.",
+      "conflict_type": "contradictory_results",
+      "explanation": "Rauscher et al. reported that students performed better on spatial tasks after listening to Mozart than after relaxation or silence. Steele et al. attempted to reproduce the effect but found no statistically significant or practically meaningful improvement. The studies therefore disagree about whether the short-term Mozart effect can be reliably observed."
+    },
+    "evaluation": {
+      "conflict_type_correct": true,
+      "claim_correct": true,
+      "explanation_score_1_to_5": 4,
+      "notes": "Accurate high-level comparison. It could be stronger by noting the original study's small sample and that the replication followed the original procedural guidance."
+    }
+  },
+  {
+    "pair_id": "yedekar-mozart-effect",
+    "strategy": "evidence_first",
+    "model": "ChatGPT GPT-6 (prompting exercise completed in this session)",
+    "output": {
+      "conflicting_claim": "Whether a brief period of Mozart listening produces a measurable temporary improvement in spatial-reasoning task scores.",
+      "conflict_type": "replication_failure",
+      "explanation": "Rauscher et al. (1993) tested 36 college students and reported higher spatial-task scores after Mozart than after relaxation or silence (F(2,35)=7.08, p=0.002). Steele et al. (1999) attempted a replication based on the original procedure but found neither a statistically significant effect nor a practically meaningful effect size. The later study therefore failed to reproduce the original short-term result; neither paper establishes an effect on general intelligence."
+    },
+    "evaluation": {
+      "conflict_type_correct": false,
+      "claim_correct": true,
+      "explanation_score_1_to_5": 4,
+      "notes": "The explanation and claim are accurate, but the best category under the assignment's definitions is contradictory_results for the selected pair because the two studies report opposing results. Calling it replication_failure is defensible in ordinary language but less consistent with the chosen gold-label category."
+    }
+  },
+  {
+    "pair_id": "yedekar-minimum-wage",
+    "strategy": "zero_shot",
+    "model": "ChatGPT GPT-6 (prompting exercise completed in this session)",
+    "output": {
+      "conflicting_claim": "Whether raising New Jersey's minimum wage reduced employment in fast-food restaurants.",
+      "conflict_type": "contradictory_results",
+      "explanation": "Card and Krueger found that employment increased relative to Pennsylvania after the minimum-wage rise. Neumark and Wascher found that employment decreased when they reanalysed the same policy episode. The two studies reach opposite conclusions about the employment effect."
+    },
+    "evaluation": {
+      "conflict_type_correct": false,
+      "claim_correct": true,
+      "explanation_score_1_to_5": 3,
+      "notes": "The answer captures the opposing estimates but misses the key methodological basis of the disagreement: telephone-survey data and a 410-store sample versus payroll records and a 230-store sample. The assignment's methodological_disagreement category is more informative."
+    }
+  },
+  {
+    "pair_id": "yedekar-minimum-wage",
+    "strategy": "evidence_first",
+    "model": "ChatGPT GPT-6 (prompting exercise completed in this session)",
+    "output": {
+      "conflicting_claim": "Whether New Jersey's 1992 minimum-wage increase reduced fast-food employment relative to Pennsylvania.",
+      "conflict_type": "methodological_disagreement",
+      "explanation": "Card and Krueger (1994) used telephone-survey data from 410 restaurants and estimated a relative employment gain of about 13%. Neumark and Wascher (1995) used payroll records from 230 restaurants and estimated a statistically significant relative employment decline of 4.6%. Because the studies use different employment data sources and samples, their opposing estimates are tied to methodological and measurement differences rather than an identical replication."
+    },
+    "evaluation": {
+      "conflict_type_correct": true,
+      "claim_correct": true,
+      "explanation_score_1_to_5": 5,
+      "notes": "Correctly identifies the disputed policy effect and explains why data source and sample differences matter."
+    }
+  }
+]

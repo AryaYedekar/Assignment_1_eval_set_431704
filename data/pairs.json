@@ -1,0 +1,62 @@
+[
+  {
+    "pair_id": "yedekar-power-posing",
+    "domain": "psychology",
+    "paper_a": {
+      "title": "Power Posing: Brief Nonverbal Displays Affect Neuroendocrine Levels and Risk Tolerance",
+      "authors": "Dana R. Carney, Amy J. C. Cuddy, and Andy J. Yap",
+      "year": 2010,
+      "doi_or_url": "https://doi.org/10.1177/0956797610383437",
+      "pdf_url": "https://www2.psych.purdue.edu/~gfrancis/Classes/PSY392/CarneyEtAl2010.pdf",
+      "text": "The authors randomly assigned 42 participants to high-power or low-power poses. Participants held two poses for one minute each. The paper reports that high-power posing increased testosterone, decreased cortisol, increased self-reported feelings of power, and increased risk tolerance compared with low-power posing. The authors conclude that brief expansive postures can cause physiological and behavioral changes."
+    },
+    "paper_b": {
+      "title": "Assessing the Robustness of Power Posing: No Effect on Hormones and Risk Tolerance in a Large Sample of Men and Women",
+      "authors": "Eva Ranehill, Anna Dreber, Magnus Johannesson, Susanne Leiberg, Sunhae Sul, and Roberto A. Weber",
+      "year": 2015,
+      "doi_or_url": "https://doi.org/10.1177/0956797614553946",
+      "pdf_url": "https://www.zne.uzh.ch/dam/jcr%3Ae5fc4c3c-d50e-4aa9-96ab-4389e426d20d/Psychological%20Science-2015-Ranehill-0956797614553946.pdf",
+      "text": "The authors conducted a conceptual replication with 200 participants (98 women and 102 men), similar procedures, and an experimenter-blind design. They report a significant effect of posing on self-reported feelings of power, consistent with Carney et al., but no significant effect on hormonal levels or on any of the behavioral tasks, including risk-taking."
+    }
+  },
+  {
+    "pair_id": "yedekar-mozart-effect",
+    "domain": "psychology / cognitive science",
+    "paper_a": {
+      "title": "Music and spatial task performance",
+      "authors": "Frances H. Rauscher, Gordon L. Shaw, and Katherine N. Ky",
+      "year": 1993,
+      "doi_or_url": "https://doi.org/10.1038/365611a0",
+      "pdf_url": "https://www.uwosh.edu/psychology/wp-content/uploads/sites/203/2020/11/Rauscher_Shaw-Ky_1993.pdf",
+      "text": "Thirty-six college students completed spatial-reasoning tasks after three listening conditions: ten minutes of Mozart's Sonata for Two Pianos in D major, a relaxation tape, or silence. The authors report higher spatial-task scores after Mozart than after relaxation or silence (F(2,35)=7.08, p=0.002). They describe the effect as temporary, limited to the period of the spatial task."
+    },
+    "paper_b": {
+      "title": "The Mystery of the Mozart Effect: Failure to Replicate",
+      "authors": "Kenneth M. Steele, Karen E. Bass, and Melissa D. Crook",
+      "year": 1999,
+      "doi_or_url": "https://doi.org/10.1111/1467-9280.00169",
+      "pdf_url": "https://moodle2.units.it/pluginfile.php/413723/mod_resource/content/3/Steele1999AgainstMozartEffect.pdf",
+      "text": "The authors attempted to reproduce the Mozart effect by following procedural instructions supplied by the original researchers and replicating one of the original positive procedures. They failed to obtain a statistically significant effect or an effect size suggesting practical significance. They conclude that there is little evidence to support intellectual intervention programs based on the Mozart effect."
+    }
+  },
+  {
+    "pair_id": "yedekar-minimum-wage",
+    "domain": "economics / labor economics",
+    "paper_a": {
+      "title": "Minimum Wages and Employment: A Case Study of the Fast-Food Industry in New Jersey and Pennsylvania",
+      "authors": "David Card and Alan B. Krueger",
+      "year": 1994,
+      "doi_or_url": "https://doi.org/10.2307/2118030",
+      "pdf_url": "https://gabriel-zucman.eu/files/teaching/CardKrueger94.pdf",
+      "text": "Card and Krueger surveyed 410 fast-food restaurants in New Jersey and eastern Pennsylvania before and after New Jersey raised its minimum wage from $4.25 to $5.05 per hour. Their difference-in-differences comparison found no indication that the increase reduced employment. The relative employment gain in New Jersey was reported as about 2.76 full-time-equivalent employees per store, or 13 percent (Table 3 / Section III.A)."
+    },
+    "paper_b": {
+      "title": "The Effect of New Jersey's Minimum Wage Increase on Fast-Food Employment: A Re-Evaluation Using Payroll Records",
+      "authors": "David Neumark and William Wascher",
+      "year": 1995,
+      "doi_or_url": "https://doi.org/10.3386/w5224",
+      "pdf_url": "https://www.nber.org/system/files/working_papers/w5224/w5224.pdf",
+      "text": "Neumark and Wascher re-evaluated the same New Jersey-Pennsylvania minimum-wage episode using payroll records from 230 fast-food restaurants. For comparable sets of restaurants, they report that the payroll data imply a 4.6 percent relative decrease in employment in New Jersey compared with Pennsylvania; this decrease is statistically significant at the five-percent level. They argue that the payroll-based result is opposite to the positive employment estimate obtained from Card and Krueger's telephone-survey data."
+    }
+  }
+]

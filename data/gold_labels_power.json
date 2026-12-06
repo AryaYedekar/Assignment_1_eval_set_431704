@@ -1,0 +1,21 @@
+{
+  "pair_id": "yedekar-power-posing",
+  "domain": "psychology",
+  "paper_a": {
+    "title": "Power Posing: Brief Nonverbal Displays Affect Neuroendocrine Levels and Risk Tolerance",
+    "authors": "Dana R. Carney, Amy J. C. Cuddy, and Andy J. Yap",
+    "year": 2010,
+    "doi_or_url": "https://doi.org/10.1177/0956797610383437"
+  },
+  "paper_b": {
+    "title": "Assessing the Robustness of Power Posing: No Effect on Hormones and Risk Tolerance in a Large Sample of Men and Women",
+    "authors": "Eva Ranehill, Anna Dreber, Magnus Johannesson, Susanne Leiberg, Sunhae Sul, and Roberto A. Weber",
+    "year": 2015,
+    "doi_or_url": "https://doi.org/10.1177/0956797614553946"
+  },
+  "conflicting_claim": "Whether adopting high-power poses causes physiological changes (testosterone and cortisol) and increased behavioral risk tolerance.",
+  "conflict_type": "replication_failure",
+  "evidence_a": "Carney et al. (2010), pp. 1363–1368, especially Results/Discussion: in a sample of 42, high-power posing was reported to increase testosterone and risk tolerance and decrease cortisol relative to low-power posing.",
+  "evidence_b": "Ranehill et al. (2015), pp. 653–656, especially Results: in a larger conceptual replication (N=200), no significant effects were found for hormones or behavioral tasks; self-reported feelings of power did remain significant.",
+  "explanation": "The studies test a closely related power-posing manipulation but disagree on its physiological and behavioral consequences. The original small-sample study reported changes in testosterone, cortisol, and risk-taking, whereas the larger, experimenter-blind replication did not find significant hormonal or behavioral effects. The disagreement is outcome-specific rather than a complete failure to reproduce every result, because both studies report an effect on self-reported feelings of power."
+}

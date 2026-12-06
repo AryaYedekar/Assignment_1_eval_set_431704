@@ -1,0 +1,14 @@
+You are analysing two scientific papers. Identify the main substantive disagreement between them.
+
+Return ONLY valid JSON with exactly these keys:
+- conflicting_claim: one concise sentence stating the claim on which the papers disagree
+- conflict_type: exactly one of contradictory_results, methodological_disagreement, replication_failure, definition_scope_mismatch, effect_size_disagreement, outdated_information
+- explanation: 2–4 sentences explaining what each paper found and why the findings disagree
+
+Do not invent findings. If the papers differ in methods or scope, mention that distinction. Distinguish the outcomes measured; do not claim that a paper found no effect on outcomes it did not test.
+
+PAPER A:
+{paper_a_text}
+
+PAPER B:
+{paper_b_text}

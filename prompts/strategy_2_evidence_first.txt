@@ -1,0 +1,19 @@
+Task: compare the evidence in two scientific papers and classify their disagreement.
+
+Use this sequence internally:
+1. Extract Paper A's research question, sample/design, measured outcome(s), and reported result.
+2. Extract the same four elements for Paper B.
+3. Compare only outcomes and conditions that are sufficiently comparable.
+4. Decide whether the disagreement is primarily contradictory_results, methodological_disagreement, replication_failure, definition_scope_mismatch, effect_size_disagreement, or outdated_information.
+5. State any important qualification (for example, an outcome that both papers agree on, or different data sources/samples).
+
+Return ONLY valid JSON with exactly these keys:
+- conflicting_claim: one concise sentence stating the main disputed claim
+- conflict_type: exactly one of contradictory_results, methodological_disagreement, replication_failure, definition_scope_mismatch, effect_size_disagreement, outdated_information
+- explanation: 2–4 sentences. Explicitly connect the reported evidence in A and B; avoid overgeneralising beyond the outcomes measured.
+
+PAPER A:
+{paper_a_text}
+
+PAPER B:
+{paper_b_text}

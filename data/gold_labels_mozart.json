@@ -1,0 +1,21 @@
+{
+  "pair_id": "yedekar-mozart-effect",
+  "domain": "psychology / cognitive science",
+  "paper_a": {
+    "title": "Music and spatial task performance",
+    "authors": "Frances H. Rauscher, Gordon L. Shaw, and Katherine N. Ky",
+    "year": 1993,
+    "doi_or_url": "https://doi.org/10.1038/365611a0"
+  },
+  "paper_b": {
+    "title": "The Mystery of the Mozart Effect: Failure to Replicate",
+    "authors": "Kenneth M. Steele, Karen E. Bass, and Melissa D. Crook",
+    "year": 1999,
+    "doi_or_url": "https://doi.org/10.1111/1467-9280.00169"
+  },
+  "conflicting_claim": "Whether brief exposure to Mozart's music produces a measurable short-term improvement in spatial-reasoning performance.",
+  "conflict_type": "contradictory_results",
+  "evidence_a": "Rauscher et al. (1993), Nature 365, p. 611: 36 students performed better on spatial tasks after Mozart than after relaxation or silence; repeated-measures ANOVA F(2,35)=7.08, p=0.002.",
+  "evidence_b": "Steele et al. (1999), Psychological Science 10(4), pp. 366–369: attempted replication following the original researchers' procedural guidance produced neither a statistically significant effect nor an effect size suggesting practical significance.",
+  "explanation": "The original study reported a temporary improvement in spatial-task performance after listening to Mozart, compared with relaxation or silence. Steele and colleagues attempted to reproduce the effect using a procedure based on the original report but did not find a statistically or practically meaningful improvement. The pair therefore represents a direct replication disagreement about the existence of the short-term effect, not a claim that music increases general intelligence."
+}
